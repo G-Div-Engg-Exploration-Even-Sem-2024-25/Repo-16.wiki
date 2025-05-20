@@ -1,1 +1,2 @@
-.
+Need Statement
+This project develops an Automated Floor Cleaning Machine utilizing rack and pinion, lead screw, linkage, or gear systems, controlled by an ESP32 or Arduino Mega 2560. The system integrates sensors for obstacle detection and surface mapping, while actuators drive mechanical cleaning mechanisms such as brushes and wipers. The automation ensures efficient, systematic cleaning with minimal human intervention. Designed for homes, offices, and industrial spaces, this machine enhances hygiene, reduces labor, and improves cleaning consistency through precise motion control and adaptive navigation
