@@ -49,3 +49,28 @@ DESIGN 3
 
 
 ![WhatsApp Image 2025-03-26 at 08 48 46_6aa3e022](https://github.com/user-attachments/assets/582ea350-eb66-4665-a98b-85e39aaa608f)
+
+
+
+ FUNCTION CLUSTERING
+
+
+
+
+![image](https://github.com/user-attachments/assets/2835b55c-5d33-47ac-ac7b-e966b6f40f51)
+
+
+
+
+
+INTERACTION DETAILS
+
+
+
+
+Subsystem 1 | Subsystem 2 | Subsystem 3
+-- | -- | --
+Spatial |   |  
+Data |   |  
+Material |   |  
+
