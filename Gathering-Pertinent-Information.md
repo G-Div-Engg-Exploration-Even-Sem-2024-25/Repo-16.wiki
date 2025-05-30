@@ -1,3 +1,4 @@
+# Definition<br>
 An automated floor cleaning machine is a robotic device designed to autonomously clean floor surfaces with minimal human intervention. These machines are equipped with sensors, brushes, and water tanks to scrub, mop, and vacuum various types of flooring, including tiles, wood, and concrete.
 
 # Purpose<br>
