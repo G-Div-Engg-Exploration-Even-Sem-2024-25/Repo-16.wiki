@@ -1,6 +1,6 @@
 An automated floor cleaning machine is a robotic device designed to autonomously clean floor surfaces with minimal human intervention. These machines are equipped with sensors, brushes, and water tanks to scrub, mop, and vacuum various types of flooring, including tiles, wood, and concrete.
 
-Purpose/br
+Purpose\br
 The primary purpose of automated floor cleaning machines is to enhance cleaning efficiency and consistency. They are particularly beneficial in large commercial and industrial spaces such as shopping malls, airports, hospitals, and warehouses, where maintaining cleanliness is crucial. Key benefits include:
 
 Time and Labor Savings: By automating routine cleaning tasks, these machines free up human resources for more complex duties.
