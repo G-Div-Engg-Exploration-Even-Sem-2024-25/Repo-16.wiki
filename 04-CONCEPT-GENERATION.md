@@ -16,9 +16,6 @@ TEAM5 | Functions from User Perspective | Functions from Designer perspective
 4 || Alert when any object infront of machine|
 5 || Indication after complition the work|
 
-<!--EndFragment-->
-</body>
-</html>
 
 
  4.2 FUNCTION TREE
