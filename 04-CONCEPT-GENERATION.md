@@ -43,8 +43,8 @@ Serial No. | subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
 
   |   | CONCEPT DESIGN
 -- | -- | --
-Serial No. | subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4|
-1 | Indication of Machine started | Traffic type indicator | Signal Lamp | Baomain LED indicator | simple red LED|
+Serial No. | subfunctions   | Concept 1  | Concept 2  | Concept 3       | Concept 4|
+1 | Indication of Machine started        | Traffic type indicator     | Signal Lamp         | Baomain LED indicator      | simple red LED|
 1 | mopping | Rolling mop | Circular mop | Brush mop | Round mop|
 3 | object sensor | ultrasonic sensor | dual optical sensors | proximity sensor | lidar-based navigation|
 4 | Water dispensing | Plastic bottle | Sprinkler | Can | Square box|
