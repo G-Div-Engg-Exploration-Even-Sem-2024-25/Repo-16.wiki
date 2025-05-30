@@ -30,15 +30,21 @@ Activity 1 |  
 4.4 CONCEPT DESIGN
 
 
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+  |   |   | CONCEPT DESIGN
+-- | -- | -- | --
+  | Serial No. | subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
+  | 1 | Indication of Machine started | Traffic type indicator | Signal Lamp | Baomain LED indicator | simple red LED
+  | 1 | mopping | Rolling mop | Circular mop | Brush mop | Round mop
+  | 3 | object sensor | ultrasonic sensor | dual optical sensors | proximity sensor | lidar-based navigation
+  | 4 | Water dispensing | Plastic bottle | Sprinkler | Can | Square box
+  | 5 | indication of work completion | Traffic type indicator | Signal green lamp | Harmony XB-4 | Green indicator
+  | 6 | Alert alarm | 24V loud security alarm | 12V alert siren horn | Jenix wired mini horn | DC 12V red wired horn
+  |   |   |   |   |   |  
 
-  |   | CONCEPT DESIGN
--- | -- | --| -- |-- |--
-Serial No. | subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
-1 | Indication of Machine started | Traffic type indicator | Signal Lamp | Baomain LED indicator | simple red LED
-1 | mopping | Rolling mop | Circular mop | Brush mop | Round mop
-3 | object sensor | ultrasonic sensor | dual optical sensors | proximity sensor | lidar-based navigation
-4 | Water dispensing | Plastic bottle | Sprinkler | Can | Square box
-5 | indication of work completion | Traffic type indicator | Signal green lamp | Harmony XB-4 | Green indicator
-6 | Alert alarm | 24V loud security alarm | 12V alert siren horn | Jenix wired mini horn | DC 12V red wired horn
-
+<!--EndFragment-->
+</body>
+</html>
  
