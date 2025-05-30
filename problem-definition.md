@@ -1,1 +1,0 @@
-Design the semiautomatic floor cleaning machine which is portable ,durable and  user friendly within the buget of 3000,size of 1.5*1.5, minimum of 2 hour battery life and rectangle in shape which can mop the floor, indicates start, indicates complition, alert when liquid will be about to finish and alert when any when any object come between track.
