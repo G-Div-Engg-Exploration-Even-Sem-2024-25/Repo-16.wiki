@@ -1,12 +1,12 @@
 4.1 ESTABLISHING FUNCTION
 Activity 1 |  
 -- | --
-TEAM5 | Functions from User Perspective | Functions from Designer perspective
-1 | It should mop the floor | Indication after starting the machine
-2 |   | dispensing of liquid
-3 |   | Mopping of floor
-4 |   | Alert when any object infront of machine
-5 |   | Indication after complition the work
+|Functions from User Perspective | Functions from Designer perspective|
+| It should mop the floor | Indication after starting the machine|
+|   | dispensing of liquid|
+|   | Mopping of floor|
+|   | Alert when any object infront of machine|
+|   | Indication after complition the work|
 <BR>
 
 
