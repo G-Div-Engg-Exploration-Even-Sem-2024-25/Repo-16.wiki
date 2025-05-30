@@ -2,8 +2,8 @@ Team No. 16
 
 Name | Roll No. | USN NO. | E-Mail
 -- | -- | -- | --
-RAVI BADIGER  | 766      | 01FE24BME073 | 01fe24bme148@kletech.ac.in
-SURAJ KAVERI  | 727      | 01FE24BME727 | 01fe24bme028@kletech.ac.in
-KIRAN         | 769      | 01FE24BME768 | 01fe24bme062@kletech.ac.in
-RADIKA HIRADDI| 728      | 01FE24BME728 | 01fe24bme029@kletech.ac.in
-koushalya     | 789      | 01FE24BME716 | 01fe24bme016@kletech.ac.in
+RAVI BADIGER  | 766      | 01FE24BME075 | 01fe24bme075@kletech.ac.in
+SURAJ KAVERI  | 724      | 01FE24BME024 | 01fe24bme024@kletech.ac.in
+KIRAN         | 725      | 01FE24BME025 | 01fe24bme025@kletech.ac.in
+RADIKA HIRADDI| 749      | 01FE24BME144 | 01fe24bme144@kletech.ac.in
+koushalya     | 748      | 01FE24BME049 | 01fe24bme049@kletech.ac.in
