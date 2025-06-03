@@ -15,4 +15,5 @@ Cost Efficiency: Over time, these machines reduce the need for manual labor and 
 Smart Integration: Many models offer features like scheduling, remote control via smartphone apps, and compatibility with smart home systems.
 
  https://youtu.be/2utLjjkXpIg?si=cWQLD4-iT3UVU1DE
+
  https://youtu.be/zC-dYKTpeMU?si=p-DEZ2BWp28inGmp
