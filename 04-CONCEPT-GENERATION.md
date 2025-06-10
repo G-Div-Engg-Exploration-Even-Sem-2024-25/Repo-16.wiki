@@ -31,18 +31,4 @@ Activity 1 |  
 
 
 
-  <html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-CONCEPT DESIGN
---
-Concept 1 || Concept 2 |
-
-| Concept 3| | Concept 4||
-Traffic type indicator | Signal Lamp | Baomain LED indicator | simple red LED
-Rolling mop | Circular mop | Brush mop | Round mop
-ultrasonic sensor | dual optical sensors | proximity sensor | lidar-based navigation
-Plastic bottle | Sprinkler | Can | Square box
-Traffic type indicator | Signal green lamp | Harmony XB-4 | Green indicator
-24V loud security alarm || 12V alert siren horn | Jenix wired mini horn | DC 12V red wired horn
-  |   |   |  
+  
