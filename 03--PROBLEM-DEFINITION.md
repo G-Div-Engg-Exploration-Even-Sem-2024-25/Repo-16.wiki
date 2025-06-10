@@ -35,11 +35,32 @@
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 1.1 Identify client's objectives
 --
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+1.1 Identify client's objectives
+--
+1.the machine should be user friendly
+2.machine is semi - automated
+3.the machine should be portable
+4.machine should be durable
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+1.1 Identify client's objectives
+--
 1.the machine should be user friendly
 2.machine is semi - automated
 3.the machine should be portable
 4.machine should be durable
 
+<!--EndFragment-->
+</body>
+</html>
+
+<!--EndFragment-->
+</body>
+</html>
 <!--EndFragment-->
 </body>
 </html>
