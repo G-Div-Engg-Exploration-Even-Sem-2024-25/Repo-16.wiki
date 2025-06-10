@@ -28,6 +28,7 @@ Activity 1 |  
 
 
 4.4 CONCEPT DESIGN
+![image](https://github.com/user-attachments/assets/81a404dc-3496-4001-9ce2-d428d5d98297)
 
 
 
