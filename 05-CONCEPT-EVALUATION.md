@@ -63,6 +63,13 @@ DESIGN 5
 
 
 
+
+![image](https://github.com/user-attachments/assets/d22390cb-9801-4243-8eb7-9d1244348b16)
+
+DESIGN 6
+
+
+
  FUNCTION CLUSTERING
 
 
