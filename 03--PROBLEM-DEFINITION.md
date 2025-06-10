@@ -29,6 +29,9 @@
 
 1} | PROBLEM DEFINATION 1.1
 *  Design the semiautomatic floor cleaning machine which is portable, durable ,  user friendly aesthetically good.
+
+
+
 ![image](https://github.com/user-attachments/assets/ad3675ad-0cf3-460b-ac38-db1adde9c82b)
 
 
