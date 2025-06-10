@@ -24,21 +24,19 @@
 13 | In which shape do you what your machine to be ? | Rectangle |   |   | Yes
 14 | Do you want to alert you when any object come between track ? | Yes |   | yes |  
 15 | What type of interface do u want ? | User friendly | Yes |   |  
-16 |   |   |   |   |  
-17 |   |   |   |   |  
-  |   |   |   |   |  
+ 
 
 
 1} | PROBLEM DEFINATION 1.1
-*  Design the semiautomatic floor cleaning machine which is portable, durable and  user friendly 
+*  Design the semiautomatic floor cleaning machine which is portable, durable ,  user friendly aesthetically good.
 
 
 2} | PROBLEM DEFINATION 1.2
-*  Design the semiautomatic floor cleaning machine which is portable ,durable and user friendly within the buget of 3000,size of 1.5*1.5, minimum of 2 hour battery life and rectangle in shape 
+*  Design the semiautomatic floor cleaning machine which is portable ,durable ,user friendly and aesthetically good within the buget of 3000,size of 1.5*1.5, minimum of 2 hour battery life and rectangle in shape 
 
 
 3} PROBLEM DEFINATION 1.3 
-* Design the semiautomatic floor cleaning machine which is portable ,durable and  user friendly within the buget of 3000,size of 1.5*1.5, minimum of 2 hour battery life and rectangle in shape which can mop the floor, indicates start, indicates complition, alert when liquid will be about to finish and alert when any when any object come between track 
+* Design the semiautomatic floor cleaning machine which is portable ,durable , user friendly  and aesthetically goodwithin the buget of 3000,size of 1.5*1.5, minimum of 2 hour battery life and rectangle in shape which can mop the floor, indicates start, indicates complition, alert when liquid will be about to finish and alert when any when any object come between track 
 
 
 
