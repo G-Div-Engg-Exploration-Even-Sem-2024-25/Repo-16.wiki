@@ -39,7 +39,7 @@ DESIGN 2
 
 
 
-![WhatsApp Image 2025-04-01 at 17 10 47_f6fe406f](https://github.com/user-attachments/assets/371566fa-15b1-4ab5-a63f-ff8054f5b158)
+![image](https://github.com/user-attachments/assets/5e89366d-c99a-4558-9a19-11dcacd25902)
 
 
 
