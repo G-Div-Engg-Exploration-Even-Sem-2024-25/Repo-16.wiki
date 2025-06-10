@@ -50,6 +50,17 @@ DESIGN 3
 
 ![WhatsApp Image 2025-03-26 at 08 48 46_6aa3e022](https://github.com/user-attachments/assets/582ea350-eb66-4665-a98b-85e39aaa608f)
 
+DESIGN 4
+
+
+![image](https://github.com/user-attachments/assets/4fc26f47-7981-467d-8bb1-21a8421c105c)
+
+
+
+
+
+DESIGN 5
+
 
 
  FUNCTION CLUSTERING
