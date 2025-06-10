@@ -90,9 +90,6 @@ INTERACTION DETAILS
 
 
 
-Subsystem 1 | Subsystem 2 | Subsystem 3
--- | -- | --
-Spatial |   |  
-Data |   |  
-Material |   |  
+![image](https://github.com/user-attachments/assets/11c86712-8488-45e5-adad-5c9a4e437889)
+
 
