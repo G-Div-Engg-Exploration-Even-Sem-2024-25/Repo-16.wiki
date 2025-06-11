@@ -43,7 +43,7 @@
 2}  PROBLEM DEFINATION 1.2
 *  Design the semiautomatic floor cleaning machine which is portable ,durable ,user friendly and aesthetically good within the buget of 3000,size of 1.5*1.5, minimum of 2 hour battery life and rectangle in shape
 
- | 1.2 Identify the client's constraints
+  | 1.2 Identify the client's constraints
 -- | --
 1 | machine should be within the budget of 3000
 2 | machine size should be 1.5*1.5
