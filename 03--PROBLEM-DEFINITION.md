@@ -29,8 +29,20 @@
 
 1} | PROBLEM DEFINATION 1.1
 *  Design the semiautomatic floor cleaning machine which is portable, durable ,  user friendly aesthetically good.
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+  | 1.1 Identify the client's objectives
+-- | --
+1 | The machine should be user friendly
+2 | the machine is semi-automatic
+3 | the machine should be portable
+4 | the machice should be durable
+5 | the machine should be astheatically good
 
-![image](https://github.com/user-attachments/assets/a1a729cf-2d99-489f-af6a-3f0f366d7e8a)
+<!--EndFragment-->
+</body>
+</html>
 
 
 
