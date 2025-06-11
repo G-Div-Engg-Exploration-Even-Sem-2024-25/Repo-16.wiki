@@ -1,6 +1,6 @@
 2D DIAGRAM
 
-
+blob:https://web.whatsapp.com/abf25698-4cf8-40e8-8c0a-ae7cb5f8adf2
 
 
 
