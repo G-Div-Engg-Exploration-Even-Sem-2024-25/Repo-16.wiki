@@ -46,7 +46,6 @@
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 1.2 Identify the client's constraints
 --
 1.machine should be within the budget of 3000
