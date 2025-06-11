@@ -62,5 +62,13 @@
 3} PROBLEM DEFINATION 1.3 
 * Design the semiautomatic floor cleaning machine which is portable ,durable , user friendly  and aesthetically goodwithin the buget of 3000,size of 1.5*1.5, minimum of 2 hour battery life and rectangle in shape which can mop the floor, indicates start, indicates complition, alert when liquid will be about to finish and alert when any when any object come between track 
 
+  | 1.3 Identify client's required functions
+-- | --
+1 | The machine should mop the floor
+2 | Machine should alter when liquid is about to finish
+3 | machine should alter when object comes in between the track
+4 | machine should indicate start and completion of work|
+
+
 
 
