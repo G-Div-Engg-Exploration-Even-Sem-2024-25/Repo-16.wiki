@@ -37,11 +37,7 @@
 3 | the machine should be portable
 4 | the machice should be durable
 5 | the machine should be astheatically good|
-  |  
 
-<!--EndFragment-->
-</body>
-</html>
 
 
 2}  PROBLEM DEFINATION 1.2
