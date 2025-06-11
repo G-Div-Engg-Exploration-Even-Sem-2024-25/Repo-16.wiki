@@ -30,9 +30,6 @@ DESIGN 1
 
 
 
-![WhatsApp Image 2025-04-01 at 17 10 47_132cd68a](https://github.com/user-attachments/assets/81c165a5-9161-4b80-ac9a-7fe2f7661cbb)
-
-
 
 
 DESIGN 2
