@@ -28,6 +28,9 @@ Total |   | 3 | 0 | -12 | 17
 DESIGN 1
 
 
+![image](https://github.com/user-attachments/assets/0904d583-17bd-4006-9727-91c8ccaa23ce)
+
+
 
 
 
