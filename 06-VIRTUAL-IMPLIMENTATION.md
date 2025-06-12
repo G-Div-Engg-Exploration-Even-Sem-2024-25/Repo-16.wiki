@@ -30,8 +30,21 @@ CIRCUIT DIAGRAM
 ![image](https://github.com/user-attachments/assets/cbdc1bae-05ed-43c9-8490-7fe30bcd303e)
 
 3D DIAGRAMS
+TOP 
 
 ![image](https://github.com/user-attachments/assets/50fb00cc-0737-4613-aa21-84c95acb3ff9)
+
+BOTTOM
+
+![image](https://github.com/user-attachments/assets/eb043566-98f8-4fe0-86fe-9ed8eafd6f67)
+
+FRONT
+
+![image](https://github.com/user-attachments/assets/8159e84e-e779-42a7-b526-4c55b41b0fed)
+ 
+SIDE
+![image](https://github.com/user-attachments/assets/350bf90a-34a5-4476-a742-1fa6231fd91a)
+
 
 
 ![image](https://github.com/user-attachments/assets/7aecc98a-9c70-4f8b-a983-5a06b6769c2d)
