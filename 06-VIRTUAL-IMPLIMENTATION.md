@@ -1,10 +1,28 @@
 6.1 FLOOR CLEANING
 2D MODELING
+BASE
+![WhatsApp Image 2025-06-12 at 15 27 24_666e92a7](https://github.com/user-attachments/assets/9ca05a43-863d-4aa1-9b44-2458e0dd71e1)
 
-![image](https://github.com/user-attachments/assets/00a5bbfc-3361-4d12-a714-6e4b96a78ba9)
+WATER TANK
+![WhatsApp Image 2025-06-12 at 15 27 15_1932d249](https://github.com/user-attachments/assets/b5b7af69-d03c-4431-a2ad-6bd63eb9938e)
 
-![image](https://github.com/user-attachments/assets/27640bde-b1e3-4399-9cc6-ea1fc1a16df8)
+MOTOR HOLDER
+![WhatsApp Image 2025-06-12 at 15 27 20_c7a1a961](https://github.com/user-attachments/assets/7637357d-d80c-483d-ba48-667c7fe05802)
 
+WHEEL
+![WhatsApp Image 2025-06-12 at 15 27 23_88eb5fb4](https://github.com/user-attachments/assets/f40446de-1837-41aa-b104-ed702ac74247)
+
+DC SUPPORT
+![WhatsApp Image 2025-06-12 at 15 27 23_15e04e1b](https://github.com/user-attachments/assets/69d2c547-893f-4884-b4fb-a62ab73a0821)
+
+
+![WhatsApp Image 2025-06-12 at 15 27 25_096f5590](https://github.com/user-attachments/assets/e08dc0ac-a237-4fa4-9c78-94b6105f9e94)
+
+
+![WhatsApp Image 2025-06-12 at 15 27 24_1dbbb4d2](https://github.com/user-attachments/assets/3da88cd2-71be-4eac-a1a1-1f5f35e2278f)
+
+
+![WhatsApp Image 2025-06-12 at 15 27 27_e39e4956](https://github.com/user-attachments/assets/33307f52-8297-47bf-ad42-5bb68e0ac100)
 
 
 CIRCUIT DIAGRAM
