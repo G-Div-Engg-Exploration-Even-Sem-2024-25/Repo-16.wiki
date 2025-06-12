@@ -1,4 +1,5 @@
-2D DIAGRAM
+6.1 FLOOR CLEANING
+2D MODELING
 
 ![image](https://github.com/user-attachments/assets/00a5bbfc-3361-4d12-a714-6e4b96a78ba9)
 
