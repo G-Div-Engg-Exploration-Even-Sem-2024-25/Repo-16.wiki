@@ -28,7 +28,6 @@
 
 
 1} | PROBLEM DEFINATION 1.1
-*  Design the semiautomatic floor cleaning machine which is portable, durable ,  user friendly aesthetically good.
 
   | 1.1 Identify the client's objectives
 -- | --
@@ -38,11 +37,11 @@
 4 | the machice should be durable
 5 | the machine should be astheatically good|
 
+*  Design the semiautomatic floor cleaning machine which is portable, durable ,  user friendly aesthetically good.
+
 
 
 2}  PROBLEM DEFINATION 1.2
-*  Design the semiautomatic floor cleaning machine which is portable ,durable ,user friendly and aesthetically good within the buget of 3000,size of 1.5*1.5, minimum of 2 hour battery life and rectangle in shape
-
  
   | 1.2 Identify the client's contraints
 -- | --
@@ -51,12 +50,11 @@
 3 | the machine battery life should be 2 hours
 4 | the machine shape should be rectangle|
 
-
+*  Design the semiautomatic floor cleaning machine which is portable ,durable ,user friendly and aesthetically good within the buget of 3000,size of 1.5*1.5, minimum of 2 hour battery life and rectangle in shape
 
 
 
 3} PROBLEM DEFINATION 1.3 
-* Design the semiautomatic floor cleaning machine which is portable ,durable , user friendly  and aesthetically goodwithin the buget of 3000,size of 1.5*1.5, minimum of 2 hour battery life and rectangle in shape which can mop the floor, indicates start, indicates complition, alert when liquid will be about to finish and alert when any when any object come between track 
 
   | 1.3 Identify client's required functions
 -- | --
@@ -64,6 +62,8 @@
 2 | Machine should alter when liquid is about to finish
 3 | machine should alter when object comes in between the track
 4 | machine should indicate start and completion of work|
+
+* Design the semiautomatic floor cleaning machine which is portable ,durable , user friendly  and aesthetically goodwithin the buget of 3000,size of 1.5*1.5, minimum of 2 hour battery life and rectangle in shape which can mop the floor, indicates start, indicates complition, alert when liquid will be about to finish and alert when any when any object come between track 
 
 
 
