@@ -31,6 +31,8 @@ CIRCUIT DIAGRAM
 
 3D DIAGRAMS
 
+![image](https://github.com/user-attachments/assets/50fb00cc-0737-4613-aa21-84c95acb3ff9)
+
 
 ![image](https://github.com/user-attachments/assets/7aecc98a-9c70-4f8b-a983-5a06b6769c2d)
 
