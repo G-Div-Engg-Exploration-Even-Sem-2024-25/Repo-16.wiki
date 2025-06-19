@@ -51,25 +51,3 @@ SIDE
 ![image](https://github.com/user-attachments/assets/7aecc98a-9c70-4f8b-a983-5a06b6769c2d)
 
 
-Here is the table created using the data you provided, organized column-wise as in your screenshots:
-
-#	Consumable	Length (m)	Width (m)	Thickness (m)	Unit Volume (m³)	Unit Weight (kg)	Qty	Total Volume (m³)	Total Weight (kg)	Unit EE (MJ/m³)	Unit EE (MJ/kg)	Total EE (MJ)
-
-1	Acrylic sheet	–	–	3.6 × 10⁻³	3.6 × 10⁻³	0.432	1	3.6 × 10⁻³	0.432	117	–	50.544
-2	Washer	–	–	–	–	0	–	–	0.0002	–	–	0
-3	Nylon sleeve	–	–	–	–	0.0001	2	–	0.0002	148	–	0.0296
-4	Nylon rod	–	–	–	–	7.0 × 10⁻⁵	1	–	7.0 × 10⁻⁵	148	–	0.0104
-5	Nut & Bolt	–	–	–	–	0.00015 (Total)	–	–	0.00015	153	–	0.02295
-6	Wheel	–	–	–	–	0.03	2	–	0.06	57	–	3.42
-7	Cast wheel	–	–	–	–	0.016	2	–	0.032	84.44	–	2.7021
-	Total	–	–	–	–	–	–	–	0.52435 kg	–	–	56.72965 MJ
-
-
-If you'd like, I can now generate this as a clean PDF in proper tabular format. Should I proceed?
-
-
-
-
-
-
-
